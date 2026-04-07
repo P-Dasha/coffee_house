@@ -1,4 +1,5 @@
-let cart = [];
+let cart = []; 
+//
 
 const buttons = document.querySelectorAll(".add-btn");
 const cartContainer = document.getElementById("cart");
