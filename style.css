@@ -1,0 +1,136 @@
+body {
+    background: rgb(245, 240, 230);
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+}
+
+/* Меню */
+header ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+header ul li a {
+    color: rgb(139, 69, 19);
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-style: normal;
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+}
+
+header ul li a:hover {
+    color: rgb(205, 133, 63); /* цвет при наведении */
+    background-color: rgba(205, 133, 63, 0.1);
+    border-radius: 5px;
+}
+
+/* Заголовки на странице товара */
+main h2 {
+    color: black;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(230, 220, 210);
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+
+/* Краткое описание товара */
+main h2 + p {
+    color: rgb(101, 67, 33);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+    margin-bottom: 20px;
+}
+
+/* Подробное описание товара */
+main h3 + p {
+    color: rgb(70, 70, 70);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+/* Список характеристик товара */
+main ul:not(header ul) {
+    list-style-type: none;
+    padding-left: 30px;
+    background-color: rgb(250, 245, 240);
+    padding: 15px 15px 15px 40px;
+    border-radius: 8px;
+    border-left: 4px solid rgb(139, 69, 19);
+}
+
+/* Изображения вместо маркеров для списка характеристик */
+main ul:not(header ul) li {
+    list-style-type: none;
+    background-image: url('images/coffee-bean.png');
+    background-repeat: no-repeat;
+    background-position: 0 5px;
+    background-size: 16px 16px;
+    padding-left: 25px;
+    margin-bottom: 8px;
+    font-family: 'Georgia', serif;
+    font-size: 15px;
+    color: rgb(60, 60, 60);
+}
+
+/* выделение сильных элементов в списке */
+main ul li strong {
+    color: rgb(110, 70, 30);
+    font-weight: 600;
+}
+
+/* Заоголовок h3 (Варианты подачи) */
+main h3 {
+    color: black;
+    font-size: 17px;
+    font-weight: 500;
+    background-color: rgb(220, 210, 200);
+    padding: 5px 12px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Изображения товаров */
+main img {
+    border: 2px solid rgb(180, 140, 100);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+main img:hover {
+    transform: scale(1.02);
+}
+
+/* Ссылка на полное изображение */
+main a[href$=".jpeg"] {
+    display: inline-block;
+    margin: 10px 0;
+}
+
+/* Главный заголовок h1 */
+main h1 {
+    color: rgb(80, 45, 20);
+    font-size: 28px;
+    text-align: center;
+    border-bottom: 2px solid rgb(180, 140, 100);
+    padding-bottom: 10px;
+}
+
+/* Подвал */
+footer {
+    margin-top: 30px;
+    color: rgb(100, 100, 100);
+    font-size: 14px;
+    text-align: center;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Улёт - Каталог</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+    </header>
+    <hr> <!-- Горизонтальная черта после меню -->
+
+    <main>
+        <h1>Каталог</h1>
+        
+        <!-- Напиток 1 -->
+        <div class="product" data-name="Латте" data-price="220" data-category="coffee">
+            <h2>Латте</h2>
+            <a href="latte.html">
+                <img src="images/latte.jpeg" width="150">
+            </a>
+            <p><a href="latte.html">Подробнее</a></p>
+            <button class="add-btn">Добавить в корзину</button>
+        </div>
+        
+        <!-- Напиток 2 -->
+        <div class="product" data-name="Капучино" data-price="200" data-category="coffee">
+            <h2>Капучино</h2>
+            <a href="cappuccino.html">
+                <img src="images/cappuccino.jpeg" width="150">
+            </a>
+            <p><a href="cappuccino.html">Подробнее</a></p>
+            <button class="add-btn">Добавить в корзину</button>
+        </div>
+        
+        <!-- Напиток 3 -->
+        <div class="product" data-name="Американо" data-price="150" data-category="coffee">
+            <h2>Американо</h2>
+            <a href="americano.html">
+                <img src="images/americano.jpeg" width="150">
+            </a>
+            <p><a href="americano.html">Подробнее</a></p>
+            <button class="add-btn">Добавить в корзину</button>
+        </div>
+        
+        <!-- Напиток 4 (чай)-->
+        <div class="product" data-name="Зелёный чай" data-price="120" data-category="tea">
+            <h2>Зелёный чай</h2>
+            <img src="images/tea.jpg" width="150">
+            <p>Ароматный зелёный чай</p>
+            <button class="add-btn">Добавить в корзину</button>
+        </div>
+    </main>
+    
+    <hr>
+
+    <h2>Фильтр</h2>
+    <select id="filter">
+        <option value="all">Все</option>
+        <option value="coffee">Кофе</option>
+        <option value="tea">Чай</option>
+    </select>
+
+    <hr>
+
+    <h2>Корзина</h2>
+    <div id="cart"></div>
+    <p id="total">Итого: 0</p>
+
+    <button id="clear">Очистить корзину</button>
+    <button id="pay">Оплатить</button>
+
+    <hr> <!-- Горизонтальная черта перед подвалом -->
+
+    <footer>
+        <p>&copy; 2026 Улёт. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
